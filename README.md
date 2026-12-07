@@ -18,6 +18,7 @@ Atualizo sempre que concluo um novo exercício, com meta semanal.
 | 8 | [ex008_controle_gastos_diario.py](ex008_controle_gastos_diario.py) | Lista os gastos do dia e emite um alerta ao chegar perto do limite. | menu com `while True` + `break`, funções, `not in` |
 | 9 | [ex009_gasto_por_categoria.py](ex009_gasto_por_categoria.py) | Soma os gastos e mostra o total e o percentual por categoria. | dicionário montado pelo programa, `in`, soma por chave (`+=`), `.items()`, `:.1%` |
 | 10 | [Extrato do mês](ex010_extrato_do_mes.py) | Soma entradas e saídas, calcula o saldo e mostra as saídas acima de um valor | função que retorna lista, maior valor sem max(), `and`, constantes |
+| 11 | [Orçamento x gastos do mês](ex011_orcamento_do_mes.py) | Compara o gasto de cada categoria com o orçamento e lista as que passaram do limite digitado | dicionário montado pelo programa, busca por chave (`orcamento[categoria]`), lista vazia no `if`, % → decimal |
 
 ## Como executar
 

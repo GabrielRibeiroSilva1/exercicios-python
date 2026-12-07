@@ -1,4 +1,4 @@
-LIMITE = 500
+LIMITE = 300
 
 def filtrar_saidas(movimentos, valor_minimo):
     resultado = []
