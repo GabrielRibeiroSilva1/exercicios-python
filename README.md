@@ -20,6 +20,7 @@ Atualizo sempre que concluo um novo exercício, com meta semanal.
 | 10 | [Extrato do mês](ex010_extrato_do_mes.py) | Soma entradas e saídas, calcula o saldo e mostra as saídas acima de um valor | função que retorna lista, maior valor sem max(), `and`, constantes |
 | 11 | [Orçamento x gastos do mês](ex011_orcamento_do_mes.py) | Compara o gasto de cada categoria com o orçamento e lista as que passaram do limite digitado | dicionário montado pelo programa, busca por chave (`orcamento[categoria]`), lista vazia no `if`, % → decimal |
 | 12 | [Variação de gastos](ex012_variacao_de_gastos.py) | Compara os gastos de dois meses por categoria, mostra a variação em % (com sinal), aponta categorias novas e lista as que subiram acima do limite digitado | fórmula de variação (depois − antes) ÷ antes, `:+.1%` no f-string, `in` para achar categoria nova, função chamando outra função |
+| 13 | [Mercado mês a mês](ex013_mercado_mes_a_mes.py) | Mostra a variação mensal dos gastos e qual mês teve o maior aumento | variável `anterior`, `None`, `:.2%`, condição compara até os decimais |
 
 ## Como executar
 
